@@ -1,4 +1,4 @@
-# SIC-TinyLlama-NL2SQL
+# SIC-TinyLlama-NL2SQL 
 
 A powerful Natural Language to SQL (NL2SQL) system that leverages a locally running TinyLlama model, Retrieval-Augmented Generation (RAG), and a modern web interface to allow users to query databases using plain English.
 
